@@ -52,7 +52,7 @@ function App() {
                 <div className="hero-photo-frame">
                   <img src={profileImage} alt="Kalyah standing in front of a globe installation" />
                   <div className="hero-photo-shade" />
-                  <p className="hero-photo-label"><span>01</span> / THE BUILDER</p>
+                  <p className="hero-photo-label"><span>KM</span> / THE BUILDER</p>
                 </div>
                 <div className="hero-coordinate" aria-hidden="true">ENGINEER<br />IN PROGRESS</div>
                 <div className="hero-orbit" aria-hidden="true" />
