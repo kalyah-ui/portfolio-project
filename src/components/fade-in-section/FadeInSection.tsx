@@ -31,7 +31,16 @@ export default function FadeInSection({
 
     if (ref.current) observer.observe(ref.current);
 
-    return () => observer.disconnect();
+    // Content remains visible as a fallback if IntersectionObserver misses
+    // an already-mounted or unusually tall section.
+    const fallback = window.setTimeout(() => {
+      ref.current?.classList.add("visible");
+    }, 700);
+
+    return () => {
+      window.clearTimeout(fallback);
+      observer.disconnect();
+    };
   }, []);
 
   return (

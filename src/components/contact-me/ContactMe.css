@@ -79,3 +79,14 @@
   background: var(--accent-border);
   cursor: not-allowed;
 }
+
+@media (max-width: 520px) {
+  .contact-form-container {
+    padding: 20px;
+  }
+
+  .name-email-container {
+    flex-direction: column;
+    gap: 0;
+  }
+}

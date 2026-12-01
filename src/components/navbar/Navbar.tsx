@@ -5,7 +5,7 @@ import './Navbar.css'
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const menuRef = useRef<HTMLUListElement | null>(null);
-  const hamburgerRef = useRef<HTMLDivElement | null>(null);
+  const hamburgerRef = useRef<HTMLButtonElement | null>(null);
 
   const toggleMenu = () => setIsOpen(prev => !prev);
   const closeMenu = () => setIsOpen(false);
@@ -46,11 +46,17 @@ function Navbar() {
           <li><a href="#contact">Contact</a></li>
         </ul>
 
-        <div className="navbar-hamburger" onClick={toggleMenu} ref={hamburgerRef}>
+        <button 
+          className="navbar-hamburger" 
+          onClick={toggleMenu} 
+          ref={hamburgerRef}
+          aria-expanded={isOpen}
+          aria-label="Toggle navigation menu"
+        >
           <span></span>
           <span></span>
           <span></span>
-        </div>
+        </button>
 
         <ul className={`navbar-mobile-menu ${isOpen ? 'active' : ''}`} ref={menuRef}>
           <li><a href="#home" onClick={closeMenu}>Home</a></li>

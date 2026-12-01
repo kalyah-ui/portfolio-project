@@ -22,16 +22,20 @@ export default function AboutMe() {
         <div className="about-text">
           <h1>About Me</h1>
           <p>
-            Hi, I'm Kalyah McKesey, an engineering student in my third year of university.
-            I love learning new things and am currently orbiting between school,
-            side projects, and co-op terms.
+            Hi, I'm Kalyah McKesey, a third-year Computer Systems 
+            Engineering student who enjoys building software that 
+            turns complex problems into practical tools. I'm usually 
+            balancing school, side projects, and co-op terms while 
+            exploring new technologies and finding excuses to build things.
             <br /><br />
-            I have real-world software development experience in UI design, Angular,
-            Microsoft Power Platform, and Googling error messages at light speed.
+            I have hands-on experience in software development, 
+            automation, AI-powered applications, and cloud-based systems, 
+            with a particular interest in products that make data easier to 
+            understand and act on.
             <br /><br />
-            When I'm not coding, I'm probably redesigning something that didn't
-            ask to be redesigned, or discussing the effects of entering a
-            black hole with my friends.
+            When I'm not coding, I'm probably redesigning something that 
+            worked perfectly fine before I touched it, or debating what 
+            would actually happen if someone fell into a black hole.
             <br /><br />
           </p>
 

@@ -1,44 +1,54 @@
-.fade-in-up-section {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: opacity 0.8s ease, transform 0.8s ease;
+.fade-in-up-section,
+.fade-in-down-section,
+.fade-in-left-section,
+.fade-in-right-section {
+  opacity: 1;
+  transition: opacity 800ms ease, transform 800ms cubic-bezier(0.2, 0.75, 0.25, 1);
 }
 
-.fade-in-up-section.visible {
-  opacity: 1;
-  transform: translateY(0);
+.fade-in-up-section {
+  transform: none;
 }
 
 .fade-in-down-section {
-  opacity: 0;
-  transform: translateY(-20px);
-  transition: opacity 0.8s ease, transform 0.8s ease;
+  transform: none;
 }
-
-.fade-in-down-section.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
 
 .fade-in-left-section {
-  opacity: 0;
-  transform: translateX(-20px);
-  transition: opacity 0.8s ease, transform 0.8s ease;
-}
-
-.fade-in-left-section.visible {
-  opacity: 1;
-  transform: translateX(0);
+  transform: none;
 }
 
 .fade-in-right-section {
-  opacity: 0;
-  transform: translateX(20px);
-  transition: opacity 0.8s ease, transform 0.8s ease;
+  transform: none;
 }
 
+.fade-in-up-section:not(.visible),
+.fade-in-down-section:not(.visible),
+.fade-in-left-section:not(.visible),
+.fade-in-right-section:not(.visible) {
+  opacity: 0.01;
+}
+
+.fade-in-up-section:not(.visible) {
+  transform: translateY(20px);
+}
+
+.fade-in-down-section:not(.visible) {
+  transform: translateY(-20px);
+}
+
+.fade-in-left-section:not(.visible) {
+  transform: translateX(-20px);
+}
+
+.fade-in-right-section:not(.visible) {
+  transform: translateX(20px);
+}
+
+.fade-in-up-section.visible,
+.fade-in-down-section.visible,
+.fade-in-left-section.visible,
 .fade-in-right-section.visible {
   opacity: 1;
-  transform: translateX(0);
+  transform: translate(0, 0);
 }

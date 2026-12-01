@@ -2,7 +2,7 @@
   width: 100%;
   max-width: 1280px;
   margin: 0 auto;
-  padding: 20px 32px;
+  padding: 18px 32px;
   padding-inline: 24px;
   display: flex;
   justify-content: space-between;
@@ -11,13 +11,15 @@
 }
 
 .navbar {
+  position: fixed;
   top: 0;
+  left: 0;
   width: 100%;
   display: flex;
   justify-content: center;
   padding: 0;
-  backdrop-filter: blur(12px);
-  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(16px);
+  background: rgba(12, 10, 19, 0.86);
   border-bottom: 1px solid var(--border);
   z-index: 50;
 }
@@ -25,7 +27,7 @@
 /* Desktop defaults */
 .navbar-menu {
   display: flex;
-  gap: 32px;
+  gap: 24px;
   font-family: var(--heading);
   letter-spacing: 1px;
 }
@@ -37,17 +39,38 @@
 }
 
 .navbar-menu a {
-  color: var(--text-h);
+  color: #c4b8d7;
   text-decoration: none;
-  transition: 0.2s ease;
+  font-size: 12px;
+  transition: color 0.2s ease;
 }
 
 .navbar-menu a:hover {
-  text-shadow: var(--glow-magenta);
+  color: #c8c0dc;
+  text-shadow: none;
+}
+
+.navbar-logo a {
+  color: #f7f3ff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.navbar-logo a::before {
+  content: "//";
+  margin-right: 9px;
+  color: #c8c793;
+  font-family: var(--mono);
+  font-weight: 400;
 }
 
 /* Mobile overrides */
 @media (max-width: 768px) {
+  .navbar-container {
+    padding: 16px 20px;
+  }
+
   .navbar-menu {
     display: none;
     /* hide desktop menu on mobile */
@@ -56,7 +79,13 @@
   .navbar-hamburger {
     display: flex;
     flex-direction: column;
+    justify-content: center;
     gap: 6px;
+    width: 44px;
+    height: 44px;
+    padding: 8px;
+    border: 0;
+    background: transparent;
     cursor: pointer;
   }
 
@@ -74,7 +103,7 @@
     background: var(--surface-2);
     border: 1px solid var(--border);
     padding: 20px;
-    border-radius: 12px;
+    border-radius: 2px;
     display: none;
     /* hidden until active */
     flex-direction: column;
@@ -85,5 +114,10 @@
   .navbar-mobile-menu.active {
     display: flex;
     /* show when isOpen === true */
+  }
+
+  .navbar-mobile-menu a {
+    color: var(--text-h);
+    text-decoration: none;
   }
 }

@@ -3,9 +3,19 @@ import './MyProjects.css'
 
 const projects = [
   { id: 1, name: "Portfolio", description: "A responsive portfolio website built with React and TypeScript.", tools: ["React", "TypeScript", "HTML/CSS", "Vite", "Figma"] },
-  { id: 2, name: "Telemetry Dashboard", description: "A real‑time telemetry dashboard that generates structured logs and visualizes system performance metrics.", tools: ["Python", "FastAPI", "React", "Vite", "Typescript", "HTML/CSS"] },
+  {
+    id: 2,
+    name: "Loam",
+    description: "An agricultural intelligence platform that combines climate, geospatial, and NASA Earth observation data to support land evaluation and crop planning.",
+    tools: ["React", "FastAPI", "Google Cloud", "Mapbox", "Geospatial Analytics"]
+  },
   { id: 3, name: "Temperature & Humidity Sensor", description: "A simple sensor that uses a Raspberry Pi for monitoring environmental conditions.", tools: ["Raspberry Pi", "Android Studio", "Flutter", "Python"] },
-  { id: 4, name: "Password Security Checker", description: "A program that uses a cracked password database to evaluate the strength of passwords.", tools: ["Python", "Java"] },
+  {
+    id: 4,
+    name: "ER Angel",
+    description: "An AI-powered patient monitoring system that analyzes webcam-derived health signals and generates prioritized risk alerts.",
+    tools: ["React", "Node.js", "SQLite", "Presage", "Docker"]
+  },
 ];
 
 function ProjectCard({ project }: { project: { id: number; name: string; description: string; tools: string[] } }) {

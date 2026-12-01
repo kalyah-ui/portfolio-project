@@ -10,8 +10,9 @@
 }
 
 .skill-card {
-  background: var(--surface-2);
-  backdrop-filter: blur(1px);
+  background: transparent;
+  border: 1px solid transparent;
+  backdrop-filter: none;
   border-radius: 12px;
   text-align: center;
   transition: 0.25s ease;

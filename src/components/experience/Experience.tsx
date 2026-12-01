@@ -3,14 +3,24 @@ import './Experience.css'
 
 const experiences = [
   {
+    id: 3,
+    name: "Ciena - Ottawa, ON",
+    position: "AI & Automation Intern",
+    description: `• Consolidated data from SharePoint and Excel sources into a centralized database, improving data consistency and enabling scalable analytical workflows.
+    • Developed Python-based API integrations to automate business workflows and improve data consistency across systems.
+    • Built automated data-enrichment pipelines using Azure Maps services, improving data quality and reducing manual intervention.`,
+    tools: ["Python", "API Integrations", "SharePoint", "Excel", "Azure"],
+    duration: "September 2026 - Present"
+  },
+  {
     id: 1, name: "Department of National Defence",
     position: "Software Developer Co-op",
     description: `• Worked on the dev-ops team to develop applications and tools to support the software development lifecycle of internal software products.
     • Designed and implemented a model-driven Power Apps application to streamline the process of managing software development projects, including task tracking, resource allocation, and progress monitoring.
     • Collaborated and met with clients to gather requirements, design user interfaces, and implement applications using Microsoft Power Apps and Power Automate, enhancing internal workflows and increasing efficiency.
     • Developed Power Automate flows to automate routine tasks and processes, such as data entry, notifications, and approvals, resulting in significant time savings and improved accuracy for end-users.`,
-    tools: ["Microsoft Power Platform", "User Interface Design", "Dataverse", "Data Visualization", "Requirements Gathering"],
-    duration: "March 2026 - Present"
+    tools: ["Microsoft Power Platform", "User Interface Design", "Dataverse", "Data Visualization", "Requirements Gathering", "Figma"],
+    duration: "March 2026 - August 2026"
   },
   {
     id: 2,
