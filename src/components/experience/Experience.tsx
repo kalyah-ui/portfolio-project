@@ -4,7 +4,7 @@ import './Experience.css'
 const experiences = [
   {
     id: 3,
-    name: "Ciena - Ottawa, ON",
+    name: "Ciena",
     position: "AI & Automation Intern",
     description: `• Consolidated data from SharePoint and Excel sources into a centralized database, improving data consistency and enabling scalable analytical workflows.
     • Developed Python-based API integrations to automate business workflows and improve data consistency across systems.
