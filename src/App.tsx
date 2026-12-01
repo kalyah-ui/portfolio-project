@@ -34,7 +34,7 @@ function App() {
                   I build thoughtful software and explore the systems behind it, transforming complex problems into useful tools and intuitive experiences.
                 </p>
                 <div className="hero-actions">
-                  <a className="hero-primary-link" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+                  <a className="hero-primary-link" href="#projects">Explore my work </a>
                   <a className="hero-secondary-link" href="/kalyah-mckesey-resume.pdf" download>
                     <Button variant="secondary">Download resume <span aria-hidden="true">↓</span></Button>
                   </a>
