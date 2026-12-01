@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
-import { Link } from 'react-router-dom';
 import './Navbar.css'
+import githubIcon from '../../assets/github.svg';
+import linkedinIcon from '../../assets/logo-linkedin.svg';
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -33,8 +34,13 @@ function Navbar() {
     <nav className="navbar">
       <div className="navbar-container">
 
-        <div className="navbar-logo">
-          <Link to="/">kalyahmckesey.com</Link>
+        <div className="navbar-socials">
+          <a className="navbar-social-link" href="https://github.com/kalyah-ui" target="_blank" rel="noreferrer" aria-label="Open GitHub profile in a new tab">
+            <img src={githubIcon} alt="" />
+          </a>
+          <a className="navbar-social-link" href="https://www.linkedin.com/in/kalyah-mckesey-33a30b330/" target="_blank" rel="noreferrer" aria-label="Open LinkedIn profile in a new tab">
+            <img src={linkedinIcon} alt="" />
+          </a>
         </div>
 
         <ul className="navbar-menu">

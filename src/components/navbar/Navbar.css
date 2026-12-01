@@ -121,3 +121,34 @@
     text-decoration: none;
   }
 }
+
+.navbar-socials {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar-social-link {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: rgba(12, 10, 19, 0.35);
+  transition: border-color 180ms ease, background 180ms ease, transform 180ms ease;
+}
+
+.navbar-social-link img {
+  width: 18px;
+  height: 18px;
+  filter: brightness(1.8);
+}
+
+.navbar-social-link:hover {
+  border-color: var(--accent);
+  background: var(--accent-bg);
+  transform: translateY(-2px);
+  text-shadow: none;
+}
