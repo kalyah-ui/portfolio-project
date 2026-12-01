@@ -13,7 +13,6 @@ const projects = [
     githubUrl: "https://github.com/kalyah-ui/nasa-space-apps-2026",
     demoUrl: "https://www.myloam.earth/"
   },
-  { id: 3, name: "Temperature & Humidity Sensor", description: "A simple sensor that uses a Raspberry Pi for monitoring environmental conditions.", tools: ["Raspberry Pi", "Android Studio", "Flutter", "Python"] },
   {
     id: 4,
     name: "ER Angel",
