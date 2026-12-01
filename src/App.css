@@ -112,8 +112,8 @@ h1.hero-title {
 }
 
 .hero-secondary-link .button:hover {
-  border-color: #a9e3dc;
-  background: rgba(35, 57, 57, 0.85);
+  border-color: #c8c793;
+  background: rgba(200, 199, 147, 0.16);
   box-shadow: none;
 }
 
