@@ -14,6 +14,7 @@
 }
 
 .project-card {
+  position: relative;
   background: var(--surface-2);
   border: 1px solid var(--border);
   border-radius: 12px;
@@ -31,7 +32,9 @@
   font-size: 20px;
   color: var(--text-h);
   margin-bottom: 12px;
+  padding-right: 36px;
   letter-spacing: 1px;
+  min-width: 0;
 }
 
 .project-description {
@@ -47,4 +50,77 @@
   flex-wrap: wrap;
   gap: 8px;
   margin-top: auto;
+}
+
+.project-links {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  z-index: 2;
+}
+
+.project-github-link,
+.project-demo-link {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: rgba(12, 10, 19, 0.35);
+  transition: border-color 180ms ease, background 180ms ease, transform 180ms ease;
+}
+
+.project-github-link img,
+.project-demo-link img {
+  width: 16px;
+  height: 16px;
+  filter: brightness(1.8);
+}
+
+.project-github-link:hover,
+.project-demo-link:hover {
+  border-color: var(--accent);
+  background: var(--accent-bg);
+  transform: translateY(-2px);
+  text-shadow: none;
+}
+
+.has-project-link .project-title {
+  padding-right: 44px;
+}
+
+.project-card:has(.project-demo-link) .project-title {
+  padding-right: 82px;
+}
+
+@media (max-width: 520px) {
+  .project-links {
+    top: 10px;
+    right: 10px;
+  }
+
+  .project-github-link,
+  .project-demo-link {
+    width: 28px;
+    height: 28px;
+  }
+
+  .project-github-link img,
+  .project-demo-link img {
+    width: 14px;
+    height: 14px;
+  }
+
+  .has-project-link .project-title {
+    padding-right: 38px;
+  }
+
+  .project-card:has(.project-demo-link) .project-title {
+    padding-right: 72px;
+  }
 }
